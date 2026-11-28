@@ -13465,3 +13465,13 @@ function newAvg(arr, newavg) {
   return Math.ceil(nextDonation)
 }
 ```
+Better:
+```
+const newAvg = (arr, newavg) => {
+  const result = Math.ceil(arr.reduce((acc, val) => acc - val, newavg * (arr.length + 1)));
+  
+  if (result <= 0) throw new Error('Expected New Average is too low');
+  
+  return result;
+}
+```
