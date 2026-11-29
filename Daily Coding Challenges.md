@@ -13466,7 +13466,7 @@ function newAvg(arr, newavg) {
 }
 ```
 Better:
-```
+```js
 const newAvg = (arr, newavg) => {
   const result = Math.ceil(arr.reduce((acc, val) => acc - val, newavg * (arr.length + 1)));
   
