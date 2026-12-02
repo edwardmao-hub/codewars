@@ -13499,5 +13499,6 @@ My ans:
 function vowel2index(str) {
   return str.split('').map((n, i) => 'AEIOUaeiou'.includes(n) ? i+1 : n).join('')
 }
-
 ```
+
+# Find min and max (7kyu)
