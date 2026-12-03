@@ -13493,3 +13493,11 @@ vowel2index('') == ''
 ```
 
 **Your function should be case insensitive to the vowels.**
+
+My ans:
+```js
+function vowel2index(str) {
+  return str.split('').map((n, i) => 'AEIOUaeiou'.includes(n) ? i+1 : n).join('')
+}
+
+```
