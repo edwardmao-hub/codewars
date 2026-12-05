@@ -13511,3 +13511,8 @@ function getMinMax(arr){
   return [arr[0], arr[arr.length-1]]
 }
 ```
+
+Better:
+```
+const getMinMax = arr => [Math.min(...arr), Math.max(...arr)]
+```
