@@ -13569,7 +13569,7 @@ alphabetWar("wwwwwwz");  //=> Left side wins!
 ```
 
 My ans:
-```
+```js
 function alphabetWar(fight){
   let left = {
     w: 4,
