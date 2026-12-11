@@ -13567,3 +13567,31 @@ alphabetWar("zdqmwpbs"); //=> Let's fight again!
 alphabetWar("zzzzs");    //=> Right side wins!
 alphabetWar("wwwwwwz");  //=> Left side wins!
 ```
+
+My ans:
+```
+function alphabetWar(fight){
+  let left = {
+    w: 4,
+    p: 3,
+    b: 2,
+    s: 1
+  }
+  let right = {
+    m: 4,
+    q: 3,
+    d: 2,
+    z: 1
+  }
+  let leftScore = 0, rightScore = 0
+  
+  fight.split('').forEach(c => {
+    if(left[c]) { leftScore += left[c] }
+    if(right[c]) { rightScore += right[c] }
+  })
+  
+  return leftScore > rightScore ? "Left side wins!" 
+         : leftScore < rightScore ? "Right side wins!"      
+         : "Let's fight again!"
+}
+```
