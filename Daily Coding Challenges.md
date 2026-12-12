@@ -13604,3 +13604,5 @@ function alphabetWar(fight) {
     return result ? (result < 0 ? "Left" : "Right") + " side wins!" : "Let's fight again!";
 }
 ```
+
+#### Cat and Mouse - Easy Version
