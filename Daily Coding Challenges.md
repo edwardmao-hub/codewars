@@ -13605,4 +13605,4 @@ function alphabetWar(fight) {
 }
 ```
 
-#### Cat and Mouse - Easy Version
+#### Cat and Mouse - Easy Version (7kyu)
