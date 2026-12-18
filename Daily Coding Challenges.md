@@ -13614,4 +13614,14 @@ You need to find out if the cat can catch the mouse from its current position. T
 
 `"C...m"` returns `"Caught!"` <-- as there are three characters between the two, the cat can jump.
 
-My ans
+My ans:
+```js
+function catMouse(x){
+  let dot = x.split('').reduce((total, n) => {
+    if(n === ".") total++
+    return total
+  },0)
+  return dot > 3 ? "Escaped!" : "Caught!" 
+}
+```
+
