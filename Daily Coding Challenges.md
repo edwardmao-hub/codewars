@@ -13625,3 +13625,8 @@ function catMouse(x){
 }
 ```
 
+Better:
+```
+const catMouse = x =>
+  /C\.{0,3}m/.test(x) ? `Caught!` : `Escaped!`;
+```
