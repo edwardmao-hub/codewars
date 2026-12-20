@@ -13630,3 +13630,5 @@ Better:
 const catMouse = x =>
   /C\.{0,3}m/.test(x) ? `Caught!` : `Escaped!`;
 ```
+
+#### Cat and Mouse - Harder Version
