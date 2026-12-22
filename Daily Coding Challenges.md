@@ -1,3 +1,4 @@
+
 //Last added # Beginner Series #4 Cockroach
 # The museum of incredibly dull things
 
@@ -13632,3 +13633,39 @@ const catMouse = x =>
 ```
 
 # Cat and Mouse - Harder Version (6kyu)
+You will be given a string (`x`) featuring a cat `'C'`, a dog `'D'` and a mouse `'m'`. The rest of the string will be made up of `'.'`.
+
+You need to find out if the cat can catch the mouse from its current position. The cat can jump at most (`j`) characters, and cannot jump over the dog.
+
+So:
+
+- if `j` = `5`:
+    
+    `..C.....m...D` returns `'Caught!'` <-- not more than `j` characters between the cat and the mouse
+    
+    `.....C............m......D` returns `'Escaped!'` <-- as there are more than `j` characters between the two, the cat cannot jump far enough
+    
+- if `j` = `10`:
+    
+    `...m.........C...D` returns `'Caught!'` <-- Cat can jump far enough and jump is not over dog
+    
+    `...m....D....C.......` returns `'Protected!'` <-- Cat can jump far enough, but dog is in the way, protecting the mouse
+    
+- Finally, if not all three animals are present, return `'boring without all three'`
+
+My ans:
+```js
+function catMouse(x, j){
+  let m = -1, d = -1, c = -1
+  
+  x.split('').forEach((ch,i) => {
+    if(ch === 'C') { c = i }
+    else if (ch === 'm') { m = i }
+    else if (ch === 'D') { d = i }
+  })
+  console.log(x, m, c, d, j)
+  return (m === -1 || d === -1 || c === -1) ? 'boring without all three'
+          : (Math.abs(m - c) - 1 > j) ? 'Escaped!' 
+          : ((d > m && d < c) || (d < m && d > c)) ? 'Protected!' : 'Caught!'
+}
+```
