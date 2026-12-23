@@ -13669,3 +13669,5 @@ function catMouse(x, j){
           : ((d > m && d < c) || (d < m && d > c)) ? 'Protected!' : 'Caught!'
 }
 ```
+
+Better ans:
