@@ -13671,3 +13671,5 @@ function catMouse(x, j){
 ```
 
 Better ans:
+```js
+```
