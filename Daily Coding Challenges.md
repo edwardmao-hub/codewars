@@ -13672,4 +13672,23 @@ function catMouse(x, j){
 
 Better ans:
 ```js
+function catMouse(x, j) {
+  const c = x.indexOf('C');
+  const m = x.indexOf('m');
+  const d = x.indexOf('D');
+
+  const missing = [c, m, d].includes(-1);
+  if (missing) return 'boring without all three';
+
+  const lo = Math.min(c, m);
+  const hi = Math.max(c, m);
+
+  const spacesBetween = hi - lo - 1;
+  if (spacesBetween > j) return 'Escaped!';
+
+  const dogBetween = d > lo && d < hi;
+  if (dogBetween) return 'Protected!';
+
+  return 'Caught!';
+}
 ```
