@@ -13696,3 +13696,5 @@ function catMouse(x, j) {
 Before: Time O(n) split+forEach. Space O(n) split allocates an arr of n chars. Allocations 1 arr of length n and closure. 
 
 After: Time O(n) three indexOf. Space O(1) no arr, only 3 element [c,m,d].includes. Allocations 1 arr of 3 elements
+
+#### Take the Derivative (8kyu)
