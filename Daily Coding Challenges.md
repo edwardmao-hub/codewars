@@ -13725,4 +13725,12 @@ function derive(coefficient,exponent) {
 }
 ```
 
-#### Largest Elements
+# Largest Elements (7kyu)
+Write a program that outputs the top `n` elements from a list.
+
+Example:
+
+```python
+k = 2; list = [7, 6, 5, 4, 3, 2, 1]
+==> [6, 7]
+```
