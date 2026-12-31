@@ -13719,3 +13719,8 @@ derive(5, 9) --> this should output "45x^8"
 - The exponent will never be 1, and neither number will ever be 0
 
 My ans
+```js
+function derive(coefficient,exponent) {
+  return `${coefficient*exponent}x^${exponent-1}`
+}
+```
